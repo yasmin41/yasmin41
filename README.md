@@ -73,11 +73,11 @@ I am a dedicated <b>Software Engineering Student</b> with a deep passion for <b>
 
 <div align="center">
   <a href="https://github.com/yasmin41">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=yasmin41&radius=16&theme=tokyo-night&area=false&order=5&hide_border=true&hide_title=true&color=9B59B6&line=9B59B6&point=FFFFFF" height="300" alt="activity-graph" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yasmin41&theme=tokyonight&area=false&order=5&hide_border=true&hide_title=true&color=9B59B6&line=9B59B6&point=FFFFFF" height="300" alt="activity-graph" />
   </a>
   <br><br>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=yasmin41&theme=tokyo-night&hide_border=true&include_all_commits=true&count_private=false&title_color=9B59B6&icon_color=9B59B6" height="150" alt="stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yasmin41&theme=tokyo-night&hide_border=true&layout=compact&title_color=9B59B6&icon_color=9B59B6" height="150" alt="languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/statsusername=yasmin41&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&title_color=9B59B6&icon_color=9B59B6" height="150" alt="stats" />
+  <img src="[https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yasmin41&theme=tokyo-night](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yasmin41&theme=tokyonight)&hide_border=true&layout=compact&title_color=9B59B6&icon_color=9B59B6" height="150" alt="languages" />
 </div>
 
 <br>
